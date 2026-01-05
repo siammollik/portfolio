@@ -9,6 +9,9 @@
 }
 header{
     background-color: rgb(243, 236, 227);
+    background: url("../images/developer.png"),url("../images/header_bg.png"),rgb(243, 236, 227);
+    background-position: top left,bottom right;
+    background-repeat: no-repeat;
     padding-top: 50px;
 }
 nav{
@@ -43,4 +46,38 @@ nav{
     font-size: 20px;
     font-weight: bold;
     color: rgb(253, 253, 253);
+    cursor: pointer;
+}
+.banner-text div{
+    display: flex;
+}
+#banner{
+    /* border: 1px solid red; */
+    margin: 47px 38px 0px 230px; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max width:585px; ;
+}
+.banner-text h2{
+    font-size:45px ;
+    font-weight: 600;
+    color: #474747;
+    margin-bottom: 5px;
+}
+.banner-text h1{
+    font-size: 85px;
+    font-weight: bold;
+    color: #181818;
+    margin-bottom: 20px;
+}
+.banner-text p{
+    font-size: 18px;
+    color:#757575;
+    line-height:30px ;
+    margin-bottom: 30px;
+} 
+.banner-img{
+    max-width: 585px;
+    vertical-align:middle;
 }
